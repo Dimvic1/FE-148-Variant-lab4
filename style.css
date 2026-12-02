@@ -1,0 +1,47 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    margin: 30px;
+}
+
+/* Завдання 1 */
+
+#element9,#element10 {
+    cursor: pointer;
+}
+
+.active9 {
+    background-color: #488f8f;
+    color: #ffffff;
+}
+
+.active10 {
+    background-color: #f5f548;
+    color: #000000;
+}
+
+/* Завдання 2 */
+
+#cityImage {
+    width: 600px;
+    height: auto;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: 1px solid #808080;
+    border-radius: 5px;
+    background-color: #eeeeee;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cccccc;
+}
